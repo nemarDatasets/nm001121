@@ -23,5 +23,6 @@
     "Permission to publicly release the de-identified EEG recordings was received from the local ethics committee of the Children’s Hospital, Helsinki University Hospital, Finland. (europepmc:PMC6400100 (doi:10.1038/sdata.2019.39))"
   ],
   "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001121"
 }
