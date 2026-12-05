@@ -1,0 +1,27 @@
+{
+  "Name": "A dataset of neonatal EEG recordings with seizures annotations",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Nathan Stevenson",
+    "Karoliina Tapani",
+    "Leena Lauronen",
+    "Sampsa Vanhatalo"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.4940267",
+      "URL": "https://zenodo.org/records/4940267"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/sdata.2019.39",
+    "https://zenodo.org/records/4940267"
+  ],
+  "EthicsApprovals": [
+    "Permission to publicly release the de-identified EEG recordings was received from the local ethics committee of the Children’s Hospital, Helsinki University Hospital, Finland. (europepmc:PMC6400100 (doi:10.1038/sdata.2019.39))"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

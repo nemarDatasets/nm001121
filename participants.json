@@ -1,0 +1,39 @@
+{
+  "participant_id": {
+    "Description": "Upstream clinical_information ID (= eeg<ID>.edf); one term neonate per ID"
+  },
+  "sex": {
+    "Description": "Upstream Gender",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
+  },
+  "birth_weight": {
+    "Description": "Upstream 'BW (g)' (banded, verbatim)"
+  },
+  "gestational_age_weeks": {
+    "Description": "Upstream 'GA (weeks)' (banded, verbatim)"
+  },
+  "eeg_pma_weeks": {
+    "Description": "Upstream 'EEG to PMA (weeks)' (postmenstrual age at EEG, banded, verbatim)"
+  },
+  "diagnosis": {
+    "Description": "Upstream Diagnosis (verbatim)"
+  },
+  "neuroimaging_findings": {
+    "Description": "Upstream 'Neuroimaging Findings' (verbatim)"
+  },
+  "imaging_pna_days": {
+    "Description": "Upstream 'PNA of Imaging (days)' (banded, verbatim)"
+  },
+  "n_reviewers_annotating_seizure": {
+    "Description": "Upstream 'Number of Reviewers Annotating Seizure'"
+  },
+  "primary_localisation": {
+    "Description": "Upstream 'Primary Localisation'"
+  },
+  "other": {
+    "Description": "Upstream 'Other'"
+  }
+}

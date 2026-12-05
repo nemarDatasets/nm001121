@@ -1,0 +1,14 @@
+{
+  "onset": {
+    "Description": "Start of a run of consecutive 1-s annotation samples marked as seizure (seconds from recording start)"
+  },
+  "duration": {
+    "Description": "Length of the run in seconds"
+  },
+  "trial_type": {
+    "Description": "seizure"
+  },
+  "annotator": {
+    "Description": "Upstream annotation file: A = annotations_2017_A_fixed.csv, B = annotations_2017_B.csv, C = annotations_2017_C.csv (three independent expert annotators)"
+  }
+}

@@ -1,0 +1,80 @@
+participant_id	sex	birth_weight	gestational_age_weeks	eeg_pma_weeks	diagnosis	neuroimaging_findings	imaging_pna_days	n_reviewers_annotating_seizure	primary_localisation	other
+sub-01	F	less than 2500g	37 to 38	37 to 38	mild/moderate asphyxia	widespread ischemic changes	0 to 4	3	both hemispheres; alternating	n/a
+sub-02	M	less than 2500g	35 to 36	37 to 38	prematurity	ultrasound normal	0 to 4	1	n/a	n/a
+sub-03	M	n/a	40 to 41	41 to 42	n/a	n/a	n/a	0	n/a	n/a
+sub-04	M	3000 to 3500g	39 to 40	39 to 40	mild/moderate asphyxia	bilateral watershed area infarction	4 to 7	3	right centro-parietal	n/a
+sub-05	F	2500 to 3000g	39 to 40	39 to 40	asphyxia (undefined grade); neonatal convulsions	haemorrhage in left lateral ventricle; subarachnoidea space	0 to 4	3	left hemisphere	n/a
+sub-06	F	2500 to 3000g	39 to 40	39 to 40	mild asphyxia	ultrasound normal	0 to 4	1	n/a	n/a
+sub-07	M	2500 to 3000g	38 to 39	38 to 39	infarction	right arteria cerebri media and anterior infarction	0 to 4	3	right hemisphere	n/a
+sub-08	M	2500 to 3000g	36 to 37	36 to 37	severe asphyxia	left arteria cerebri media infarction	greater than 7	2	n/a	n/a
+sub-09	F	greater than 4000g	40 to 41	40 to 41	mild/moderate asphyxia	normal	4 to 7	3	left fronto-central	left hemisphere
+sub-10	F	3000 to 3500g	41 to 42	42 to 43	severe asphyxia	diffuse edema in both cerebral parenchyma	0 to 4	0	n/a	n/a
+sub-11	n/a	3000 to 3500g	38 to 39	39 to 40	kernicterus	left side subdural posterior haemorrhage; small haemorrhage also in right temporal; left occipital and right cerebellum	4 to 7	3	right posterior quadrant	n/a
+sub-12	M	n/a	34 to 35	38 to 39	n/a	n/a	n/a	1	n/a	n/a
+sub-13	M	3500 to 4000g	38 to 39	39 to 40	cardiac anomalies	ultrasound normal	4 to 7	3	bilateral	n/a
+sub-14	F	3000 to 3500g	38 to 39	38 to 39	developmental brain anomaly	microcephaly; cortical abnormalities	4 to 7	3	right; posterior quadrant	n/a
+sub-15	M	2500 to 3000g	36 to 37	36 to 37	asphyxia	ischemic changes in left centrum semiovale; and bilaterally in peritrigonal area as well as posterior corpus callosum	4 to 7	3	near vertex; central	n/a
+sub-16	M	3000 to 3500g	41 to 42	41 to 42	mild/moderate asphyxia	severe bilateral asphyxic changes in thalamus; capsula interna; basal ganglia and hippocampus	0 to 4	3	right hemisphere	n/a
+sub-17	F	less than 2500g	34 to 35	36 to 37	drug withdrawal syndrome; prematurity	ultrasound normal	4 to 7	3	near vertex; central	n/a
+sub-18	M	n/a	n/a	43 to 44	n/a	n/a	n/a	0	n/a	n/a
+sub-19	F	n/a	40 to 41	44 to 45	n/a	n/a	n/a	3	left hemisphere; alternating location	n/a
+sub-20	M	2500 to 3000g	38 to 39	38 to 39	severe asphyxia	ultrasound normal	0 to 4	3	left fronto-central	bilateral
+sub-21	M	less than 2500g	36 to 37	40 to 41	hypoplastic left heart syndrome	right side intraventricular haemorrhage	greater than 7	3	right hemisphere	bilateral
+sub-22	F	3500 to 4000g	40 to 41	43 to 44	meningitis	cortical ischemic changes bilaterally frontally; parietal and occipital	greater than 7	3	both posterior hemispheres; alternating	n/a
+sub-23	F	2500 to 3000g	35 to 36	36 to 37	congenital kidney illness; prematurity	ultrasound: right lateral ventricle wider	0 to 4	2	n/a	n/a
+sub-24	F	3500 to 4000g	41 to 42	42 to 43	respiratory distress; sepsis suspected	ultrasound normal	0 to 4	1	n/a	n/a
+sub-25	n/a	n/a	38 to 39	40 to 41	n/a	n/a	n/a	3	both hemispheres; alternating	n/a
+sub-26	F	3500 to 4000g	40 to 41	41 to 42	nonketotic hyperglycinemia	ultrasound: hypoplastic corpus callosum (absent posterior)	0 to 4	1	n/a	n/a
+sub-27	M	2500 to 3000g	36 to 37	38 to 39	mild prematurity; abdominal anomalies	ultrasound normal	0 to 4	0	n/a	n/a
+sub-28	M	n/a	37 to 38	39 to 40	not known	ultrasound normal	0 to 4	0	n/a	n/a
+sub-29	F	3500 to 4000g	38 to 39	38 to 39	respiratory distress; hypoglycemia	ultrasound: abnormally narrow lateral ventricles	0 to 4	0	n/a	n/a
+sub-30	M	greater than 4000g	41 to 42	41 to 42	infarction	left arteria cerebral media infarction;  laminar cortical necrosis	0 to 4	0	n/a	n/a
+sub-31	F	greater than 4000g	41 to 42	41 to 42	brain infarction; haemorrhage	right arteria cerebri media infarction; subarachnoideal haemorrhage	0 to 4	3	right hemisphere	n/a
+sub-32	M	3500 to 4000g	41 to 42	41 to 42	undefined brain development disorder	hypoplasia of pons and cerebellum	0 to 4	0	n/a	n/a
+sub-33	M	3000 to 3500g	36 to 37	37 to 38	congenital toxoplasmosis; newborn hypoglycemia	ultrasound: periventricular cysts bilaterally; left lateral ventricle enlarged	0 to 4	2	n/a	n/a
+sub-34	F	3500 to 4000g	41 to 42	41 to 42	severe asphyxia; infarction	infarction	0 to 4	3	right hemisphere	bilateral
+sub-35	F	3500 to 4000g	40 to 41	41 to 42	n/a	n/a	n/a	0	n/a	n/a
+sub-36	M	3500 to 4000g	38 to 39	40 to 41	status post cardiac operation	ultrasound normal	0 to 4	3	bilateral	n/a
+sub-37	M	3500 to 4000g	38 to 39	39 to 40	status post resuscitation; cardiac cause	ultrasound normal	0 to 4	0	n/a	n/a
+sub-38	M	greater than 4000g	41 to 42	42 to 43	mild asphyxia; neonatal convulsions	ultrasound normal	0 to 4	3	left fronto-central; parietal	bilateral
+sub-39	M	3500 to 4000g	41 to 42	41 to 42	moderate asphyxia	large infarctions; with emphasis on the left posterior quadrant	0 to 4	3	left hemisphere	alternating; right hemisphere
+sub-40	M	greater than 4000g	39 to 40	40 to 41	severe asphyxia	ischemic changes bilaterally in thalamus; capsula interna (posterior); mesencephalon; pons and vermis	0 to 4	3	left parieto-occipital	n/a
+sub-41	F	2500 to 3000g	37 to 38	38 to 39	mild/moderate asphyxia	normal	0 to 4	3	right hemisphere	bilateral
+sub-42	F	2500 to 3000g	38 to 39	39 to 40	asphyxia	small haemorrhage in the left lateral ventricle and posterior horn	4 to 7	0	n/a	n/a
+sub-43	M	2500 to 3000g	38 to 39	38 to 39	newborn apnea and hypotonia	mild subdural haemorrhage around tentorium and occipital regions	4 to 7	1	n/a	n/a
+sub-44	F	3500 to 4000g	41 to 42	41 to 42	severe asphyxia	severe bilateral asphyxic changes in thalamus and cortico-spinal tracts	0 to 4	3	bilateral	n/a
+sub-45	M	2500 to 3000g	40 to 41	40 to 41	fetal severe intraventricular haemorrhage	Right side water shed area and thalamus with ischemic changes. In addition; on the right side; hematoma in lateral ventricle and foramen Monroe; bilaterally also in posterior horns of ventricles and in the third ventricle; aqueduct and fourth ventricle.	4 to 7	0	n/a	n/a
+sub-46	F	2500 to 3000g	36 to 37	36 to 37	severe asphyxia	severe bilateral asphyxic changes in thalamus; putamen and hippocampus	0 to 4	1	n/a	n/a
+sub-47	F	3000 to 3500g	40 to 41	41 to 42	severe asphyxia; neonatal convulsions	extracranial hematomas; bilateral	4 to 7	3	bilateral	n/a
+sub-48	M	n/a	36 to 37	39 to 40	not known	n/a	n/a	0	n/a	n/a
+sub-49	F	3000 to 3500g	37 to 38	39 to 40	undefined epilepsy	n/a	n/a	0	n/a	n/a
+sub-50	F	3500 to 4000g	39 to 40	39 to 40	brain haemorrhage	right temporal haemorrhage; subdural hematoma	0 to 4	3	right hemisphere	n/a
+sub-51	F	2500 to 3000g	40 to 41	40 to 41	severe asphyxia	bilateral symmetric ischemic changes in corona radiata; basal ganglia and thalami; extending to brain stem	0 to 4	3	left hemisphere	n/a
+sub-52	M	n/a	35 to 36	43 to 44	n/a	n/a	n/a	3	bilateral	n/a
+sub-53	F	3500 to 4000g	40 to 41	40 to 41	severe asphyxia	normal	4 to 7	0	n/a	n/a
+sub-54	M	n/a	40 to 41	40 to 41	n/a	n/a	n/a	2	n/a	n/a
+sub-55	M	3500 to 4000g	41 to 42	42 to 43	neonatal withdrawal symptoms	ultrasound normal	greater than 7	0	n/a	n/a
+sub-56	M	3500 to 4000g	40 to 41	40 to 41	severe asphyxia	bilateral ischemic changes in basal ganglia and thalami	4 to 7	1	n/a	n/a
+sub-57	M	3500 to 4000g	42 to 43	42 to 43	cranial anomaly; syndromic	ultrasound normal	0 to 4	0	n/a	n/a
+sub-58	M	n/a	39 to 40	42 to 43	n/a	n/a	n/a	0	n/a	n/a
+sub-59	M	n/a	42 to 43	43 to 44	not known	n/a	n/a	0	n/a	n/a
+sub-60	M	3500 to 4000g	42 to 43	42 to 43	mild asphyxia; infarction	widespread infarctions in left arteria cerebri media and posterior	0 to 4	0	n/a	n/a
+sub-61	F	n/a	41 to 42	42 to 43	not known	n/a	n/a	1	n/a	n/a
+sub-62	M	3500 to 4000g	40 to 41	40 to 41	severe asphyxia	bilateral ischaemia; thalamus and nucleus lentiformis; cortico-spinal tracts	0 to 4	3	bilateral	n/a
+sub-63	F	greater than 4000g	39 to 40	39 to 40	severe asphyxia	right arteria cerebri media infarction; left side thalamus ischaemia	0 to 4	3	right hemisphere	n/a
+sub-64	F	2500 to 3000g	35 to 36	35 to 36	severe asphyxia	severe bilateral asphyxia changes in thalamus; capsula interna and basal ganglia	0 to 4	2	n/a	n/a
+sub-65	F	n/a	39 to 40	39 to 40	n/a	n/a	n/a	1	n/a	n/a
+sub-66	F	2500 to 3000g	41 to 42	43 to 44	infarction; neonatal convulsions	right side infarction; involving parietal area	greater than 7	3	right centro-parietal; occipital	n/a
+sub-67	F	3000 to 3500g	40 to 41	40 to 41	severe asphyxia	right frontal lobe haemorrhage	0 to 4	3	both hemispheres; alternating	n/a
+sub-68	M	greater than 4000g	39 to 40	40 to 41	infarction	left arteria cerebri media infarction	n/a	2	n/a	n/a
+sub-69	M	n/a	40 to 41	42 to 43	sepsis	sinus sagittalis sup.thrombosis; subdural effusions	4 to 7	3	both hemispheres; alternating	n/a
+sub-70	M	greater than 4000g	40 to 41	40 to 41	asphyxia	MRI normal	0 to 4	0	n/a	n/a
+sub-71	M	less than 2500g	36 to 37	39 to 40	hypothalamic hamartoma; developmental syndrome	temporal lobe cysts (possible status post haemorrhage); ultrasound	0 to 4	3	bilateral	n/a
+sub-72	M	n/a	37 to 38	37 to 38	n/a	n/a	n/a	0	n/a	n/a
+sub-73	F	3500 to 4000g	39 to 40	39 to 40	severe asphyxia	severe bilateral asphyxia changes	0 to 4	3	left fronto-central	bilateral
+sub-74	M	2500 to 3000g	34 to 35	35 to 36	severe asphyxia	post-ischemic status (susp); minor thalamic findings in ultrasound	0 to 4	2	n/a	n/a
+sub-75	M	greater than 4000g	38 to 39	38 to 39	mild/moderate asphyxia	left parietal anteria cerebri media infarction	4 to 7	3	left fronto-central;parietal	n/a
+sub-76	M	3500 to 4000g	41 to 42	41 to 42	ischaemia (classifies to HIE); infarction	Right infarction in arteria cerebri media (post/med limbs); also some in arteria cerebri post (occipit and thalamus)	0 to 4	3	right; posterior quadrant	n/a
+sub-77	F	3000 to 3500g	41 to 42	41 to 42	mild/moderate asphyxia	severe bilateral asphyxic changes in thalamus; capsula interna and basal ganglia	0 to 4	3	left centro-parietal	n/a
+sub-78	F	3500 to 4000g	41 to 42	41 to 42	acute ischaemia; infarction	right anteria cerebri media infarction; extends to basal ganglia and right side thalamus	4 to 7	3	right hemisphere	n/a
+sub-79	F	2500 to 3000g	40 to 41	41 to 42	severe asphyxia; neonatal convulsions	right side ischaemia in nucleus caudatus (caput); nucleus lentiformis; capsula interna; thalamus and anterior pons	4 to 7	3	right fronto-central; parietal	left hemisphere
