@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A dataset of neonatal EEG recordings with seizures annotations",
+  "description": "This dataset contains multi-channel EEG recordings from 79 term neonates admitted to the neonatal intensive care unit of Helsinki University Hospital, totalling 111.9 hours (median recording duration 74 minutes). Each recording was visually annotated for seizures by three independent experts. It supports development and validation of automated neonatal seizure detection methods. This is a signal-identical BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG recordings were sampled at 256 Hz and stored as EDF files, copied unmodified into BIDS with only header identifiers anonymised. Seizure annotations from three experts (A, B, C) were converted from per-second matrices into events.tsv as runs of consecutive seizure seconds. Clinical information was converted to participants.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Nathan Stevenson": {},
     "Karoliina Tapani": {},
@@ -14,6 +19,30 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Neonatal seizures"
+    },
+    {
+      "term": "Seizures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Neonatal intensive care unit"
+    },
+    {
+      "term": "seizure annotation"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.4940267",
@@ -36,46 +65,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "A dataset of neonatal EEG recordings with seizures annotations",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "4.03 GB (80 files)"
   ],
   "formats": [
     ".edf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "description": "Multi-channel EEG recordings from 79 term neonates admitted to the neonatal intensive care unit of Helsinki University Hospital, totalling 111.9 hours with a median recording duration of 74 minutes. Each recording was visually annotated for seizures by three independent experts. This BIDS conversion is signal-identical to the original Zenodo release, with seizure annotations provided as events.",
-  "methods_description": "EEG was recorded in the neonatal intensive care unit at a sampling frequency of 256 Hz. Three independent experts annotated seizures per second. EDF files were copied unmodified into BIDS with anonymised headers, and the annotation matrices were converted to events.tsv as runs of consecutive seizure seconds.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "neonatal seizures"
-    },
-    {
-      "term": "Intensive Care Units, Neonatal",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007363"
-    },
-    {
-      "term": "seizure annotation"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "c1adc9bbf73db1b33b60d9e880a4a420f7e499ebc0eeff7db8a3eb5d0ed26485"
+  "source_hash": "7ae53ec134fc50190aadc77f18a9a6d6d0ade0ae5681afc7d6a7cda1c48cd939"
 }
