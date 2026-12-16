@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A dataset of neonatal EEG recordings with seizures annotations",
-  "description": "This dataset contains multi-channel EEG recordings from 79 term neonates admitted to the neonatal intensive care unit of Helsinki University Hospital, totalling 111.9 hours (median recording duration 74 minutes). Each recording was visually annotated for seizures by three independent experts. It supports development and validation of automated neonatal seizure detection methods. This is a signal-identical BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG recordings were sampled at 256 Hz and stored as EDF files, copied unmodified into BIDS with only header identifiers anonymised. Seizure annotations from three experts (A, B, C) were converted from per-second matrices into events.tsv as runs of consecutive seizure seconds. Clinical information was converted to participants.tsv.",
+  "description": "A BIDS conversion of a dataset of multi-channel EEG recordings from 79 term neonates admitted to the neonatal intensive care unit of Helsinki University Hospital. The recordings total 111.9 hours, with a median duration of 74 minutes. Three independent experts visually annotated seizures in each recording, and the annotations are provided as events.",
+  "methods_description": "EEG was recorded at 256 Hz from neonates in the NICU. Three independent experts annotated seizures per second. The original EDF files were copied unmodified into BIDS, with only header identifiers anonymised. Annotation matrices were converted to events.tsv as runs of consecutive seizure seconds, labelled by annotator A, B or C.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,7 +24,7 @@
       "term": "EEG"
     },
     {
-      "term": "Neonatal seizures"
+      "term": "neonatal seizures"
     },
     {
       "term": "Seizures",
@@ -32,12 +32,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Intensive Care Units, Neonatal",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Neonatal intensive care unit"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007363"
     },
     {
       "term": "seizure annotation"
@@ -80,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7ae53ec134fc50190aadc77f18a9a6d6d0ade0ae5681afc7d6a7cda1c48cd939"
+  "source_hash": "f90853be7ffded50814b82a1bcab984f976bf5edc08e60bd69c7aacdcedd44a8"
 }
